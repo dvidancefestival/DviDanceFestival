@@ -1,0 +1,213 @@
+{
+  "theme": {
+    "default": "dark",
+    "rationale": "DVI Festival is a high-prestige classical Indian dance festival (Edition V). The official brand logo is an intricate cream script (#ffecd8) with saffron (#ffad00) and deep red accents, which requires dark, dramatic stage backgrounds (#3d0a42 deep plum and #120216 void plum) to achieve rich contrast and an immersive theatrical ambience."
+  },
+  "colors": {
+    "brand_tokens": {
+      "cream": "#ffecd8",
+      "saffron": "#ffad00",
+      "deep_maroon": "#65011c",
+      "deep_plum": "#3d0a42",
+      "deep_red": "#930000"
+    },
+    "accent": "#ffad00",
+    "on_accent": "#1a0108",
+    "surfaces": [
+      {
+        "name": "page_public",
+        "kind": "solid",
+        "bg": "#1c031f",
+        "on_bg": "#ffecd8",
+        "on_bg_muted": "#e2bda3",
+        "roles": {
+          "link": "#ffad00",
+          "error": "#ff6b6b",
+          "success": "#22c55e",
+          "warning": "#ffad00"
+        }
+      },
+      {
+        "name": "panel_elevated",
+        "kind": "solid",
+        "bg": "#2a062e",
+        "on_bg": "#ffecd8",
+        "on_bg_muted": "#d8b297",
+        "roles": {
+          "link": "#ffad00",
+          "accent_gold": "#ffad00",
+          "border_glow": "rgba(255, 173, 0, 0.25)"
+        }
+      },
+      {
+        "name": "card_maroon",
+        "kind": "solid",
+        "bg": "#430313",
+        "on_bg": "#ffecd8",
+        "on_bg_muted": "#e4bfa8",
+        "roles": {
+          "badge_bg": "#ffad00",
+          "badge_text": "#1a0108"
+        }
+      },
+      {
+        "name": "hero",
+        "kind": "image",
+        "contrast_against": "#18021a",
+        "guarantee": "scrim: linear-gradient(to bottom, rgba(28,3,31,0.85) 0%, rgba(61,10,66,0.7) 50%, rgba(28,3,31,0.95) 100%)",
+        "on_bg": "#ffecd8",
+        "on_bg_muted": "#f0cbb2",
+        "roles": {
+          "link": "#ffad00",
+          "accent_text": "#ffad00"
+        }
+      },
+      {
+        "name": "admin_page",
+        "kind": "solid",
+        "bg": "#140116",
+        "on_bg": "#ffecd8",
+        "on_bg_muted": "#cfa88c",
+        "roles": {
+          "sidebar_bg": "#1d0221",
+          "table_header_bg": "#2a0530",
+          "card_bg": "#220327",
+          "border": "#4d0e53",
+          "success_panel": "#0f381e",
+          "success_text": "#4ade80",
+          "duplicate_error_panel": "#4d0c15",
+          "duplicate_error_text": "#fca5a5"
+        }
+      },
+      {
+        "name": "ticket_pass_print",
+        "kind": "solid",
+        "bg": "#2e0524",
+        "on_bg": "#ffecd8",
+        "on_bg_muted": "#e2bda3",
+        "roles": {
+          "qr_box_bg": "#ffffff",
+          "qr_box_text": "#000000",
+          "gold_foil_border": "#ffad00"
+        }
+      },
+      {
+        "name": "upi_modal",
+        "kind": "solid",
+        "bg": "#26042a",
+        "on_bg": "#ffecd8",
+        "on_bg_muted": "#d8b297",
+        "roles": {
+          "qr_bg": "#ffffff",
+          "qr_text": "#000000",
+          "utr_input_bg": "#18021b",
+          "utr_input_border": "#ffad00"
+        }
+      }
+    ]
+  },
+  "typography": {
+    "headline_font": "Playfair Display Variable",
+    "headline_fallback": "'Playfair Display', Georgia, serif",
+    "body_font": "Outfit Variable",
+    "body_fallback": "'Outfit', 'DM Sans', sans-serif",
+    "mono_font": "JetBrains Mono Variable",
+    "scale_px": {
+      "display": 56,
+      "h1": 44,
+      "h2": 32,
+      "h3": 24,
+      "h4": 20,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "headlines": "font-heading font-bold tracking-tight text-[#ffecd8]",
+      "subtitles": "font-sans font-medium text-[#e2bda3] tracking-normal",
+      "labels_overlines": "font-sans text-xs uppercase tracking-[0.2em] text-[#ffad00] font-semibold",
+      "currency_numbers": "font-mono font-bold tracking-tight",
+      "body_text": "font-sans text-base leading-relaxed text-[#ffecd8]/90"
+    }
+  },
+  "entry_surfaces": {
+    "/": "dramatic stage split hero with illuminated dancer photography right, cream script logo + Edition V badge + booking CTA left",
+    "/book": "luxurious stepped booking flow with tiered ticket category cards, quantity steppers, live price calculation in INR and attendee form",
+    "/checkout": "order summary review panel with GST breakdown, attendee badge preview and proceed to UPI payment action",
+    "/payment/:ref": "UPI payment portal with generated dynamic/static UPI QR code, copyable UPI ID, countdown timer, UTR submission field and screenshot upload dropzone",
+    "/ticket/:token": "digital festival pass with authenticated QR code, seat/tier details, gate entry badge and downloadable PDF pass generator",
+    "/admin/login": "focused dark plum administrative terminal with brand mark, PIN/password gate, and security verification",
+    "/admin": "high-density operational dashboard with real-time KPI cards, revenue charts, check-in gauges and live activity feed",
+    "/admin/checkin": "high-visibility gatekeeper scanner with camera viewfinder, manual ticket ID input, counter dropdown, and massive green verified / red duplicate takeover panels"
+  },
+  "brand_assets": {
+    "logo_url": "https://customer-assets-gfyr7b9c.emergentagent.net/private/job_441ba44b-0d12-4737-8734-cf7e34b8c7b3/artifacts/004cb92acdbc78e2_Dvi-Jan-logo.png",
+    "logo_rules": "Always place on dark background (#1c031f, #3d0a42 or #2a062e). Never invert or re-color script. Maintain aspect ratio with h-12 to h-16.",
+    "festival_title": "DVI Dance Festival",
+    "festival_edition": "Edition V",
+    "currency_symbol": "₹"
+  },
+  "image_urls": {
+    "hero_dancer": {
+      "url": "https://images.unsplash.com/photo-1764014792668-bc484714744f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXIlMjBzdGFnZSUyMHBlcmZvcm1hbmNlfGVufDB8fHx8MTc5Nzk3OTM1NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Classical Indian dancer in vibrant costume performing under dramatic stage lighting",
+      "category": "hero_background"
+    },
+    "feature_kathak_odissi": {
+      "url": "https://images.unsplash.com/photo-1463592177119-bab2a00f3ccb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXIlMjBzdGFnZSUyMHBlcmZvcm1hbmNlfGVufDB8fHx8MTc5Nzk3OTM1NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Three dancers performing traditional Indian classical choreography",
+      "category": "highlights_gallery"
+    },
+    "ghungroo_feet_detail": {
+      "url": "https://images.unsplash.com/photo-1652111132299-ff1056c87b35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXIlMjBzdGFnZSUyMHBlcmZvcm1hbmNlfGVufDB8fHx8MTc5Nzk3OTM1NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Close-up of traditional dancer feet with ornate Ghungroo bells and red Alta dye",
+      "category": "about_texture"
+    },
+    "stage_atmosphere": {
+      "url": "https://images.unsplash.com/photo-1579539760267-b2e78d9d735e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHxjbGFzc2ljYWwlMjBkYW5jZSUyMGZlc3RpdmFsJTIwcGVyZm9ybWFuY2UlMjBzdGFnZSUyMGxpZ2h0c3xlbnwwfHx8fDE3OTc5NzkzNTV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Artist performing on stage under deep amber and warm haze illumination",
+      "category": "venue_atmosphere"
+    }
+  },
+  "layout_and_grids": {
+    "public_site": {
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "hero_layout": "grid grid-cols-1 lg:grid-cols-12 gap-12 items-center min-h-[90vh] py-16",
+      "bento_highlights": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "ticket_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8",
+      "agenda_timeline": "space-y-6 max-w-4xl mx-auto"
+    },
+    "admin_portal": {
+      "layout": "flex min-h-screen bg-[#140116] text-[#ffecd8]",
+      "sidebar_width": "w-64 border-r border-[#3d0a42] bg-[#1d0221] p-6 shrink-0",
+      "main_content": "flex-1 p-8 overflow-y-auto",
+      "kpi_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8",
+      "charts_grid": "grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8"
+    }
+  },
+  "motion_and_interactions": {
+    "scrolling": "Smooth container scrolling with subtle gold border glows on hover",
+    "card_hover": "transition-all duration-300 hover:-translate-y-1 hover:border-[#ffad00]/50 hover:shadow-[0_12px_32px_rgba(255,173,0,0.15)]",
+    "cta_button": "bg-gradient-to-r from-[#ffad00] to-[#e69d00] text-[#1a0108] font-semibold px-6 py-3 rounded-full hover:shadow-[0_0_24px_rgba(255,173,0,0.4)] transition-all duration-200 active:scale-95",
+    "checkin_takeover": "Animate presence alert banner filling viewport on scanned state with sound feedback and haptic pulse"
+  },
+  "accessibility": {
+    "contrast_compliance": "WCAG AA with minimum 4.5:1 ratio for all body text (#ffecd8 on #1c031f is ~14.8:1)",
+    "data_testids": "Every button, ticket counter, form input, verification trigger, scanner action, and export button MUST carry explicit data-testid in kebab-case",
+    "touch_targets": "Minimum 48px touch target for quantity steppers, scanner triggers and mobile ticket downloads",
+    "form_labels": "Explicit labels and aria-describedby for UPI reference and file upload dropzones"
+  },
+  "component_paths": {
+    "css_entry": "/app/frontend/src/index.css",
+    "app_shell": "/app/frontend/src/App.tsx",
+    "ui_components": "/app/frontend/src/components/ui/"
+  },
+  "instructions_to_main_agent": [
+    "1. Configure index.css with @import '@fontsource-variable/playfair-display'; and @import '@fontsource-variable/outfit'; and @import '@fontsource-variable/jetbrains-mono';",
+    "2. Set theme color tokens in :root and .dark using exact brand colors: #ffecd8 (cream), #ffad00 (saffron/amber), #65011c (deep maroon), #3d0a42 (deep plum), #930000 (deep red), with base background #1c031f.",
+    "3. Use the official logo provided at https://customer-assets-gfyr7b9c.emergentagent.net/private/job_441ba44b-0d12-4737-8734-cf7e34b8c7b3/artifacts/004cb92acdbc78e2_Dvi-Jan-logo.png on dark headers and ticket passes.",
+    "4. Public site MUST NOT have an FAQ section as requested. Include Hero, About, Highlights, Agenda/Schedule, Ticket Categories with price in INR (₹), Venue (map/directions), Contact, Socials, and Footer.",
+    "5. Ticket booking flow (/book, /checkout, /payment/:ref, /ticket/:token): provide smooth quantity selectors, attendee details, UPI QR code display (with copy UPI ID and intent link), UTR number submission, receipt screenshot upload, and instant verifiable ticket pass with QR code & PDF download capability.",
+    "6. Admin portal (/admin/login, /admin, /admin/bookings, /admin/payments, /admin/tickets, /admin/checkin, /admin/walkins, /admin/reports, /admin/messages, /admin/settings): high-density command center with Recharts KPIs, payment verification workflow (approve/reject/refund), camera QR scanner with full-screen green success / red duplicate panels, walk-in ticket issuer with instant cash/UPI toggles, WhatsApp message logger, and Excel export via backend API.",
+    "7. Include comprehensive data-testid attributes on all interactive elements for end-to-end testing stability."
+  ]
+}

@@ -26,8 +26,9 @@ export function setAuthTokenGetter(getter: TokenGetter | null): void {
   getAuthToken = getter;
 }
 
-async function request<T>(method: string, path: string, body?: JsonBody): Promise<T> {
-  const headers: Record<string, string> = {};
+// Extra headers for the next call only (e.g. Idempotency-Key). Admin mutations need X-DVI-CSRF.
+async function request<T>(method: string, path: string, body?: JsonBody, extra?: Record<string, string>): Promise<T> {
+  const headers: Record<string, string> = { "X-DVI-CSRF": "1", ...(extra ?? {}) };
   if (body !== undefined) headers["Content-Type"] = "application/json";
   const token = await getAuthToken?.();
   if (token) headers.Authorization = `Bearer ${token}`;
@@ -55,3 +56,22 @@ export const apiPut = <T>(path: string, body?: JsonBody) => request<T>("PUT", pa
 export const apiPatch = <T>(path: string, body?: JsonBody) =>
   request<T>("PATCH", path, body ?? null);
 export const apiDelete = <T>(path: string) => request<T>("DELETE", path);
+export const apiPostWith = <T>(path: string, body: JsonBody, headers: Record<string, string>) =>
+  request<T>("POST", path, body, headers);
+
+// Multipart upload (files) — same error contract as request().
+export async function apiUpload<T>(path: string, form: FormData): Promise<T> {
+  const res = await fetch(`${BASE}${path}`, { method: "POST", body: form, headers: { "X-DVI-CSRF": "1" } });
+  if (!res.ok) throw new ApiError(res.status, await res.json().catch(() => null));
+  return (await res.json()) as T;
+}
+
+// Binary download (PDF / Excel) through the same /api origin; cookies ride along.
+export async function apiDownload(path: string, filename: string): Promise<void> {
+  const res = await fetch(`${BASE}${path}`);
+  if (!res.ok) throw new ApiError(res.status, await res.json().catch(() => null));
+  const url = URL.createObjectURL(await res.blob());
+  const a = document.createElement("a");
+  a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
