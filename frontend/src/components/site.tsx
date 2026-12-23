@@ -59,7 +59,6 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3 lg:px-8">
         <div>
           <Logo url={ev?.logo_url} className="h-24 w-auto" />
-          <p className="mt-2 max-w-xs text-sm text-cream/60">{ev?.tagline ?? "Edition V"}</p>
         </div>
         <div className="space-y-2 text-sm text-cream/75">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-saffron">Contact</p>
